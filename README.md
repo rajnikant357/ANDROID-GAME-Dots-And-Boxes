@@ -57,8 +57,6 @@ The same command works on macOS and Linux if Gradle is on your `PATH`. To run th
 gradle :app:testDebugUnitTest
 ```
 
-The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
-
 ## Tech stack
 
 - Kotlin
